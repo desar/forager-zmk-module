@@ -50,12 +50,12 @@
             combo_kanji {
                 timeout-ms = <50>;
                 key-positions = <16 17>;
-                bindings = <&kp TILDE>;
+                bindings = <&kp LC(SPACE)>;
             };
             combo_lang {
                 timeout-ms = <50>;
                 key-positions = <17 18>;
-                bindings = <&kp LG(SPACE )>;
+                bindings = <&kp LG(SPACE)>;
             };
         };
 //        sabk: shift_to_alt_backspace {
