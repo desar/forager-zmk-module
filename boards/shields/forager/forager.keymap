@@ -129,7 +129,7 @@
             &trans          &trans          &trans          &trans          &trans                                    AS(N7)          AS(N8)          AS(N9)          &trans          &trans
             &trans          &trans          &trans          &trans          &trans                                    AS(N4)          AS(N5)          AS(N6)          &trans          &trans
             &trans          &trans          &trans          &trans          &trans                                    AS(N1)          AS(N2)          AS(N3)          &trans          &trans
-                                                                            &trans          &trans          &trans       &AS(N0)
+                                                                            &trans          &trans          &trans       AS(N0)
             >;
         };
         
