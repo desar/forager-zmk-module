@@ -83,15 +83,15 @@
     keymap {
         compatible = "zmk,keymap";
 
-#        base {
-#            display-name = "Base (QWERTY)";
-#            bindings = <
-#            &kp Q           &kp W           &kp E           &kp R           &kp T                                           &kp Y           &kp U           &kp I           &kp O           &kp P
-#            &kp A           &kp S           &kp D           &kp F           &kp G                                           &kp H           &kp J           &kp K           &kp L           &kp SEMI
-#            &kp Z           &kp X           &kp C           &kp V           &kp B                                           &kp N           &kp M           &kp COMMA       &kp DOT         &kp FSLH
-#                                                                            &lt SYM SPACE   &ht LCTRL TAB       &ht LSHFT ENTER    &lt NAV BSPC
-#            >;
-#        };
+//        base {
+//            display-name = "Base (QWERTY)";
+//            bindings = <
+//            &kp Q           &kp W           &kp E           &kp R           &kp T                                           &kp Y           &kp U           &kp I           &kp O           &kp P
+//            &kp A           &kp S           &kp D           &kp F           &kp G                                           &kp H           &kp J           &kp K           &kp L           &kp SEMI
+//            &kp Z           &kp X           &kp C           &kp V           &kp B                                           &kp N           &kp M           &kp COMMA       &kp DOT         &kp FSLH
+//                                                                            &lt SYM SPACE   &ht LCTRL TAB       &ht LSHFT ENTER    &lt NAV BSPC
+//            >;
+//        };
         base {
             display-name = "Base (QWERTY)";
             bindings = <
@@ -111,15 +111,15 @@
             >;
         };
         
-#        nav {
-#            display-name = "Navigation";
-#            bindings = <
-#            &trans          &trans          &trans          &trans          &trans                                          &kp PAGE_UP     &kp LC(PG_UP)   &kp UP          &kp LC(PG_DN)   &kp DELETE
-#            &trans          &kp LCTRL       &kp LALT        &kp LGUI        &trans                                          &kp PAGE_DOWN   &kp LEFT        &kp DOWN        &kp RIGHT       &kp BSLH
-#            &trans          &trans          &trans          &trans          &trans                                          &trans          &kp HOME        &kp END         &kp LC(SPACE)   &kp LC(SPACE)
-#                                                                            &mo SYM         &kp LSHFT       &trans          &trans
-#            >;
-#        };
+//        nav {
+//            display-name = "Navigation";
+//            bindings = <
+//            &trans          &trans          &trans          &trans          &trans                                          &kp PAGE_UP     &kp LC(PG_UP)   &kp UP          &kp LC(PG_DN)   &kp DELETE
+//            &trans          &kp LCTRL       &kp LALT        &kp LGUI        &trans                                          &kp PAGE_DOWN   &kp LEFT        &kp DOWN        &kp RIGHT       &kp BSLH
+//            &trans          &trans          &trans          &trans          &trans                                          &trans          &kp HOME        &kp END         &kp LC(SPACE)   &kp LC(SPACE)
+//                                                                            &mo SYM         &kp LSHFT       &trans          &trans
+//            >;
+//        };
         nav {
             display-name = "Navigation";
             bindings = <
@@ -130,15 +130,15 @@
             >;
         };
         
-#        sym {
-#            display-name = "Symbols";
-#            bindings = <
-#            AS(N1)          AS(N2)          AS(N3)          AS(N4)          AS(N5)                                          AS(N6)          AS(N7)          AS(N8)          AS(N9)          AS(N0)
-#            AS(GRAVE)       &sk LCTRL       &sk LALT        &sk LGUI        &sk LC(LALT)                                    AS(BSLH)        AS(MINUS)       AS(EQUAL)       AS(LBKT)        AS(RBKT)
-#            &trans          &trans          &trans          &trans          &trans                                          &trans          &trans          &trans          &trans          &kp ENTER
-#                                                                            &trans          &trans          &kp LSHFT       &mo NAV
-#            >;
-#        };
+//        sym {
+//            display-name = "Symbols";
+//            bindings = <
+//            AS(N1)          AS(N2)          AS(N3)          AS(N4)          AS(N5)                                          AS(N6)          AS(N7)          AS(N8)          AS(N9)          AS(N0)
+//            AS(GRAVE)       &sk LCTRL       &sk LALT        &sk LGUI        &sk LC(LALT)                                    AS(BSLH)        AS(MINUS)       AS(EQUAL)       AS(LBKT)        AS(RBKT)
+//            &trans          &trans          &trans          &trans          &trans                                          &trans          &trans          &trans          &trans          &kp ENTER
+//                                                                            &trans          &trans          &kp LSHFT       &mo NAV
+//            >;
+//        };
         sym {
             display-name = "Symbols";
             bindings = <
@@ -158,15 +158,15 @@
             >;
         };
         
-#        adj {
-#            display-name = "Adjust";
-#            bindings = <
-#            &bt BT_SEL 0    &bt BT_SEL 1    &bt BT_SEL 2    &bt BT_SEL 3    &bt BT_CLR_ALL                                  &kp C_SLEEP     &trans          &trans          &kp C_BRI_DN    &kp C_BRI_UP
-#            &trans          &trans          &trans          &trans          &trans                                          &trans          &trans          &trans          &kp C_VOL_DN    &kp C_VOL_UP
-#            &bootloader     &trans          &trans          &trans          &trans                                          &trans          &trans          &trans          &trans          &bootloader
-#                                                                            &trans          &trans          &trans          &trans
-#            >;
-#        };
+//        adj {
+//            display-name = "Adjust";
+//            bindings = <
+//            &bt BT_SEL 0    &bt BT_SEL 1    &bt BT_SEL 2    &bt BT_SEL 3    &bt BT_CLR_ALL                                  &kp C_SLEEP     &trans          &trans          &kp C_BRI_DN    &kp C_BRI_UP
+//            &trans          &trans          &trans          &trans          &trans                                          &trans          &trans          &trans          &kp C_VOL_DN    &kp C_VOL_UP
+//            &bootloader     &trans          &trans          &trans          &trans                                          &trans          &trans          &trans          &trans          &bootloader
+//                                                                            &trans          &trans          &trans          &trans
+//            >;
+//        };
         adj {
             display-name = "Adjust";
             bindings = <
