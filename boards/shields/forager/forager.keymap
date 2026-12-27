@@ -44,17 +44,17 @@
             };
             combo_paste {
                 timeout-ms = <50>;
-                key-positions = <12 13p>;
+                key-positions = <12 13>;
                 bindings = <&kp LC(V)>;
             };
             combo_kanji {
                 timeout-ms = <50>;
-                key-positions = <15 16>;
+                key-positions = <16 17>;
                 bindings = <&kp TILDE>;
             };
             combo_lang {
                 timeout-ms = <50>;
-                key-positions = <16 17>;
+                key-positions = <17 18>;
                 bindings = <&kp LG(SPACE )>;
             };
         };
