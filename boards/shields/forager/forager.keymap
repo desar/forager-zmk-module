@@ -125,7 +125,7 @@
             // \@$&%                                                                                                        ^?{};
             &kp INT3        &kp LBKT        &kp DOLLAR      &kp CARET       &kp PERCENT                                     &kp EQUAL       &kp QUESTION    &kp RBRC        &kp PIPE        &kp SEMI
 //          &kp BACKSLASH   &kp AT          &kp DOLLAR      &kp AMPERSAND   &kp PERCENT                                     &kp CARET       &kp QUESTION    &kp LBRC        &kp RBRC        &kp SEMI
-                                                                            l&trans          &trans          &trans       &trans
+                                                                            &trans          &trans          &trans       &trans
             >;
         };
         
