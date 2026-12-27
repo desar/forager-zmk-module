@@ -116,10 +116,16 @@
         sym {
             display-name = "Symbols";
             bindings = <
-            &kp EXCL        &kp HASH        &kp ASTERISK    &kp DQT         &kp APOS                                        &kp TILDE       &kp LT          &kp LPAR        &kp RPAR        &kp GT
-            &kp PIPE        &kp PLUS        &kp MINUS       &kp UNDERSCORE  &kp EQUAL                                       &kp GRAVE       &kp SLASH       &kp LBKT        &kp RBKT        &kp COLON
-            &kp BACKSLASH   &kp AT          &kp DOLLAR      &kp AMPERSAND   &kp PERCENT                                     &kp CARET       &kp QUESTION    &kp LBRC        &kp RBRC        &kp SEMI
-                                                                            &trans          &trans          &trans       &trans
+            // !#*"'                                                                                                        ~<()>
+            &kp EXCL        &kp HASH        &kp DQT         &kp AT          &kp AMPERSAND                                   &kp PLUS        &kp LT          &kp ASTERISK    &kp LPAR        &kp GT           
+//          &kp EXCL        &kp HASH        &kp ASTERISK    &kp DQT         &kp APOS                                        &kp TILDE       &kp LT          &kp LPAR        &kp RPAR        &kp GT
+            // |+-_=                                                                                                        `/[]:
+            &kp LS(INT3)    &kp COLON       &kp MINUS       &kp INT1        &kp UNDERSCORE                                  &kp LBRC        &kp SLASH       &kp RBKT        &kp BACKSLASH   &kp APOS
+//          &kp PIPE        &kp PLUS        &kp MINUS       &kp UNDERSCORE  &kp EQUAL                                       &kp GRAVE       &kp SLASH       &kp LBKT        &kp RBKT        &kp COLON
+            // \@$&%                                                                                                        ^?{};
+            &kp INT3        &kp LBKT        &kp DOLLAR      &kp CARET       &kp PERCENT                                     &kp EQUAL       &kp QUESTION    &kp RBRC        &kp PIPE        &kp SEMI
+//          &kp BACKSLASH   &kp AT          &kp DOLLAR      &kp AMPERSAND   &kp PERCENT                                     &kp CARET       &kp QUESTION    &kp LBRC        &kp RBRC        &kp SEMI
+                                                                            l&trans          &trans          &trans       &trans
             >;
         };
         
