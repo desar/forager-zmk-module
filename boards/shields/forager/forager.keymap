@@ -126,9 +126,9 @@
         num {
             display-name = "Numeric";
             bindings = <
-            &trans          &kp F7          &kp F8          &kp F9          &kp F10                                    AS(N7)          AS(N8)          AS(N9)          &trans          &trans
-            &trans          &kp F4          &kp F5          &kp F6          &kp F11                                    AS(N4)          AS(N5)          AS(N6)          &trans          &trans
-            &trans          &kp F1          &kp F2          &kp F3          &kp F12                                    AS(N1)          AS(N2)          AS(N3)          &trans          &trans
+            &trans          &kp F7          &kp F8          &kp F9          &kp F10                                    &trans          AS(N7)          AS(N8)          AS(N9)          &trans
+            &trans          &kp F4          &kp F5          &kp F6          &kp F11                                    &trans          AS(N4)          AS(N5)          AS(N6)          &trans
+            &trans          &kp F1          &kp F2          &kp F3          &kp F12                                    &trans          AS(N1)          AS(N2)          AS(N3)          &trans
                                                                             &trans          &trans          &trans       AS(N0)
             >;
         };
