@@ -106,9 +106,9 @@
         nav {
             display-name = "Navigation";
             bindings = <
-            &trans          &trans          &trans          &trans          &trans                                          &kp DELETE      &kp HOME        &kp UP          &kp END         &kp ESC
-            &trans          &kp LCTRL       &kp LALT        &kp LGUI        &trans                                          &kp INSERT      &kp LEFT        &kp DOWN        &kp RIGHT       &kp trans
-            &trans          &trans          &trans          &trans          &trans                                          &trans          &kp PG_DN       &kp END         &kp PG_UP       &kp trans
+            &trans          &trans          &trans          &trans          &trans                                          &kp DEL         &kp HOME        &kp UP          &kp END         &kp ESC
+            &trans          &kp LCTRL       &kp LALT        &kp LGUI        &trans                                          &kp INS         &kp LEFT        &kp DOWN        &kp RIGHT       &kp trans
+            &trans          &trans          &trans          &trans          &trans                                          &trans          &kp LC(PG_DN)   &trans          &kp LC(PG_UP)   &kp trans
                                                                             &trans         &trans       &trans          &trans
             >;
         };
